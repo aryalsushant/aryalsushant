@@ -2,7 +2,7 @@
 
 <p align="center">
   <em>CS @ USM • AI Fellow @ Break Through Tech, Cornell Tech • 2027 new grad</em><br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+2027+New+Grad;Building+AI+tools+people+actually+use;Paper+accepted+at+LLM%2726+(Springer);Contributing+to+Backstage" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+2027+New+Grad;My+portfolio+is+a+3D+game;Paper+accepted+at+LLM%2726+(Springer);Contributing+to+Backstage" alt="Typing SVG" />
 </p>
 
 <p align="center">
