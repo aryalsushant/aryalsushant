@@ -1,8 +1,8 @@
 <h1 align="center">Hey there, I'm Sushant Aryal 👋</h1>
 
 <p align="center">
-  <em>CS @ USM • AI Fellow @ Break Through Tech, Cornell Tech • 2027 new grad • low cortisol</em><br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+2027+New+Grad;Building+AI+tools+people+actually+use;Published+on+arXiv+(cs.SE);Contributing+to+Backstage" alt="Typing SVG" />
+  <em>CS @ USM • AI Fellow @ Break Through Tech, Cornell Tech • 2027 new grad</em><br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+2027+New+Grad;Building+AI+tools+people+actually+use;Paper+accepted+at+LLM%2726+(Springer);Contributing+to+Backstage" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -29,7 +29,9 @@
 
 ### 📄 Research
 **[Metrics Failure in LLM-Based Code Vulnerability Repair: An Empirical Study and a Change-Aware Screen](https://arxiv.org/abs/2609.26749)**<br>
-O. Nepal, **S. Aryal**, O. Olukola, N. Rahimi. arXiv:2609.26749 (cs.SE), Sept. 2026. [Replication package](https://github.com/OmNepal/llm-vulnrepair-metrics)
+O. Nepal, **S. Aryal**, O. Olukola, N. Rahimi.<br>
+**Accepted as a regular research paper** at the 2026 International Conference on Large Language Models (LLM'26), Las Vegas, Dec. 2026, for publication in the Springer Nature proceedings (17% acceptance rate for regular papers).<br>
+[arXiv:2609.26749](https://arxiv.org/abs/2609.26749) · [Replication package](https://github.com/OmNepal/llm-vulnrepair-metrics)
 
 The usual metrics for LLM-generated security patches can't be trusted: in one test, returning the original vulnerable code scored higher than every model we evaluated.
 
@@ -50,7 +52,6 @@ The usual metrics for LLM-generated security patches can't be trusted: in one te
 
 ### 🌍 Open Source
 - **[Backstage](https://github.com/backstage)** (CNCF): [fixed ADRs not loading from Bitbucket Server](https://github.com/backstage/community-plugins/pull/12062), with more fixes [in review](https://github.com/backstage/backstage/pulls?q=is%3Apr+author%3Aaryalsushant)
-- **[KanaDojo](https://github.com/lingdojo/kana-dojo)**: [added the Tokyo Metro theme](https://github.com/lingdojo/kana-dojo/pull/27319)
 
 ---
 
