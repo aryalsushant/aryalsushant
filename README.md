@@ -1,8 +1,8 @@
 <h1 align="center">Hey there, I'm Sushant Aryal 👋</h1>
 
 <p align="center">
-  <em>CS @ USM • AI Engineer Intern @ GoL •  low cortisol </em><br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=AI+Fellow+%7C+BreakThroughTech+%40+Cornell;Prioritizing+Creativity+in+Problem+Solving;Building+Ideas+Into+Production+%F0%9F%9A%80;Learning+Something+New+Every+Day" alt="Typing SVG" />
+  <em>CS @ USM • AI Fellow @ Break Through Tech, Cornell Tech • 2027 new grad • low cortisol</em><br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+2027+New+Grad;Building+AI+tools+people+actually+use;Published+on+arXiv+(cs.SE);Contributing+to+Backstage" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,11 +12,11 @@
 ---
 
 ### 🧑‍💻 About Me
-- 📚 CS Major, Economic Data Analysis Minor, graduating May 2027
-- 💻 Prev. AI SWE Intern @ Illumibot (Fall 2025), prev. SWE Intern @ DHA (Summer 2025)
-- 🤖 BreakThroughTech AI Fellow @ Cornell Tech
-- 🚀 4x Hackathon Winner
-- 📫 Let's connect! I'm always open to learning & collaborating!
+- 📚 CS major, Economic Data Analysis minor at the University of Southern Mississippi, 4.0 GPA, graduating May 2027
+- 🤖 Break Through Tech AI Fellow at Cornell Tech (selected from 3,000+ applicants)
+- 🧪 Honors thesis on LLMs in mental health diagnosis, under Dr. Andrew Sung
+- 🏆 4x hackathon winner, originally from Nepal
+- 🔎 **Looking for new grad roles in applied AI starting in 2027**
 
 ---
 
