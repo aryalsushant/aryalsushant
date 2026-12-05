@@ -32,6 +32,18 @@ O. Nepal, **S. Aryal**, O. Olukola, N. Rahimi. arXiv:2609.26749 (cs.SE), Sept. 2
 The usual metrics for LLM-generated security patches can't be trusted: in one test, returning the original vulnerable code scored higher than every model we evaluated.
 
 ---
+### 🚀 Projects
+| Project | What it is | Built with |
+|---|---|---|
+| [HIPAApotamus](https://github.com/Mississippi-AI-Innovation-Hub/HIPPApotamus) | Won USM's annual hackathon, then became a proof of concept for the MS Dept. of Health: BAA e-signatures, expiry reminders and a SHA-256 audit trail | Next.js, TypeScript, AWS, OpenAI |
+| DCS | Ambassadors practice donor recruitment calls against 6 AI voice personas, and trainers review how they handle hard questions. Used by 450+ ambassadors | Next.js, Supabase, ElevenLabs, OpenAI |
+| [Campus Menace](https://github.com/aryalsushant/campus-menace) | 3D campus runner for phone and desktop: dodge e-scooters, grab free pizza. [Play it](https://campus-menace.vercel.app) | React Three Fiber, three.js, Supabase |
+| [Portfolio](https://github.com/aryalsushant/alt-portfolio) | My portfolio, turned into a 3D game. [sushantaryal.com](https://sushantaryal.com) | React, R3F, Rapier |
+| [Crewly](https://github.com/iviraa/crewly) | Finds where utilities are digging up the same streets and estimates what they'd save by coordinating. I built the cost model and Solana devnet bounties | Python, Solana |
+| [HLA Nomenclature Translator](https://github.com/aryalsushant/hla-nomenclature-translator) | Shows an HLA typing at every py-ard nomenclature level side by side. [Try it](https://hla-nomenclature-translator-kappa.vercel.app) | TypeScript, Python |
+| [Swytch](https://github.com/aryalsushant/swytch-1b) | Forecasts aerospace employment across 50 states (Break Through Tech AI Studio) | Python, statsmodels, XGBoost |
+
+---
 
 ### ⚙️ Tech Stack
 
