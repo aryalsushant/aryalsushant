@@ -1,7 +1,7 @@
 <h1 align="center">Hey there, I'm Sushant Aryal 👋</h1>
 
 <p align="center">
-  <em>CS @ USM • AI Fellow @ Break Through Tech, Cornell Tech • 2027 new grad • low cortisol</em><br>
+  <em>CS @ USM • AI Fellow @ Break Through Tech, Cornell Tech • 2027 new grad</em><br>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+2027+New+Grad;Building+AI+tools+people+actually+use;Published+on+arXiv+(cs.SE);Contributing+to+Backstage" alt="Typing SVG" />
 </p>
 
