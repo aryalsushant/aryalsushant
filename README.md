@@ -50,7 +50,6 @@ The usual metrics for LLM-generated security patches can't be trusted: in one te
 
 ### 🌍 Open Source
 - **[Backstage](https://github.com/backstage)** (CNCF): [fixed ADRs not loading from Bitbucket Server](https://github.com/backstage/community-plugins/pull/12062), with more fixes [in review](https://github.com/backstage/backstage/pulls?q=is%3Apr+author%3Aaryalsushant)
-- **[KanaDojo](https://github.com/lingdojo/kana-dojo)**: [added the Tokyo Metro theme](https://github.com/lingdojo/kana-dojo/pull/27319)
 
 ---
 
