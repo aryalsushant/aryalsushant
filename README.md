@@ -19,12 +19,14 @@
 - 🔎 **Looking for new grad roles in applied AI starting in 2027**
 
 ---
+
 ### 💼 Experience
 - 🧬 **AI Intern, Gift of Life Marrow Registry** (Summer 2026): built a training tool where 450+ campus ambassadors practice donor conversations with AI personas and get feedback from their managers. Also trained models to predict stem cell collection times and cancellations.
 - 🤖 **Software Engineering Intern, Lumibot** (Fall 2025): built tooling that turns bug reports and feature requests into prioritized GitHub issues, and shipped fixes across the Illumibot Flutter app and React/Node.js site.
 - 🏥 **Software & Data Science Intern, Delta Health Alliance** (Summer 2025): built a learning management platform on AWS and taught Python to 40+ high school students in rural Mississippi.
 
 ---
+
 ### 📄 Research
 **[Metrics Failure in LLM-Based Code Vulnerability Repair: An Empirical Study and a Change-Aware Screen](https://arxiv.org/abs/2609.26749)**<br>
 O. Nepal, **S. Aryal**, O. Olukola, N. Rahimi. arXiv:2609.26749 (cs.SE), Sept. 2026. [Replication package](https://github.com/OmNepal/llm-vulnrepair-metrics)
@@ -32,6 +34,7 @@ O. Nepal, **S. Aryal**, O. Olukola, N. Rahimi. arXiv:2609.26749 (cs.SE), Sept. 2
 The usual metrics for LLM-generated security patches can't be trusted: in one test, returning the original vulnerable code scored higher than every model we evaluated.
 
 ---
+
 ### 🚀 Projects
 | Project | What it is | Built with |
 |---|---|---|
@@ -44,6 +47,7 @@ The usual metrics for LLM-generated security patches can't be trusted: in one te
 | [Swytch](https://github.com/aryalsushant/swytch-1b) | Forecasts aerospace employment across 50 states (Break Through Tech AI Studio) | Python, statsmodels, XGBoost |
 
 ---
+
 ### 🌍 Open Source
 - **[Backstage](https://github.com/backstage)** (CNCF): [fixed ADRs not loading from Bitbucket Server](https://github.com/backstage/community-plugins/pull/12062), with more fixes [in review](https://github.com/backstage/backstage/pulls?q=is%3Apr+author%3Aaryalsushant)
 - **[KanaDojo](https://github.com/lingdojo/kana-dojo)**: [added the Tokyo Metro theme](https://github.com/lingdojo/kana-dojo/pull/27319)
@@ -88,7 +92,6 @@ The usual metrics for LLM-generated security patches can't be trusted: in one te
 ---
 
 ### 📬 Get in Touch!
+[![Website](https://img.shields.io/badge/Website-00C3FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sushantaryal.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sushant-aryal)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sushant.aryal@usm.edu)
-
----
