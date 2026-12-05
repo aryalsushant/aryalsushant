@@ -2,7 +2,7 @@
 
 <p align="center">
   <em>CS @ USM • AI Fellow @ Break Through Tech, Cornell Tech • 2027 new grad</em><br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+2027+New+Grad;Building+AI+tools+people+actually+use;Paper+accepted+at+LLM%2726+(Springer);Contributing+to+Backstage" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00C3FF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+2027+New+Grad;My+portfolio+is+a+3D+game;Paper+accepted+at+LLM%2726+(Springer);Contributing+to+Backstage" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -20,6 +20,17 @@
 
 ---
 
+### 🎮 My Portfolio Is a Game
+<p align="center">
+  <a href="https://www.sushantaryal.com/interactive"><img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20MY%20PORTFOLIO-sushantaryal.com-00C3FF?style=for-the-badge" alt="Play my portfolio" /></a>
+</p>
+
+Run, jump and dash a robot across floating islands, read my work off the landmarks, collect data shards and climb to the trophy summit. Works on phones too.
+
+Prefer a regular site? There's a [classic version](https://www.sushantaryal.com/classic) too.
+
+---
+
 ### 💼 Experience
 - 🧬 **AI Intern, Gift of Life Marrow Registry** (Summer 2026): built a training tool where 450+ campus ambassadors practice donor conversations with AI personas and get feedback from their managers. Also trained models to predict stem cell collection times and cancellations.
 - 🤖 **Software Engineering Intern, Lumibot** (Fall 2025): built tooling that turns bug reports and feature requests into prioritized GitHub issues, and shipped fixes across the Illumibot Flutter app and React/Node.js site.
@@ -34,19 +45,6 @@ O. Nepal, **S. Aryal**, O. Olukola, N. Rahimi.<br>
 [arXiv:2609.26749](https://arxiv.org/abs/2609.26749) · [Replication package](https://github.com/OmNepal/llm-vulnrepair-metrics)
 
 The usual metrics for LLM-generated security patches can't be trusted: in one test, returning the original vulnerable code scored higher than every model we evaluated.
-
----
-
-### 🚀 Projects
-| Project | What it is | Built with |
-|---|---|---|
-| [HIPAApotamus](https://github.com/Mississippi-AI-Innovation-Hub/HIPPApotamus) | Won USM's annual hackathon, then became a proof of concept for the MS Dept. of Health: BAA e-signatures, expiry reminders and a SHA-256 audit trail | Next.js, TypeScript, AWS, OpenAI |
-| DCS | Ambassadors practice donor recruitment calls against 6 AI voice personas, and trainers review how they handle hard questions. Used by 450+ ambassadors | Next.js, Supabase, ElevenLabs, OpenAI |
-| [Campus Menace](https://github.com/aryalsushant/campus-menace) | 3D campus runner for phone and desktop: dodge e-scooters, grab free pizza. [Play it](https://campus-menace.vercel.app) | React Three Fiber, three.js, Supabase |
-| [Portfolio](https://github.com/aryalsushant/alt-portfolio) | My portfolio, turned into a 3D game. [sushantaryal.com](https://sushantaryal.com) | React, R3F, Rapier |
-| [Crewly](https://github.com/iviraa/crewly) | Finds where utilities are digging up the same streets and estimates what they'd save by coordinating. I built the cost model and Solana devnet bounties | Python, Solana |
-| [HLA Nomenclature Translator](https://github.com/aryalsushant/hla-nomenclature-translator) | Shows an HLA typing at every py-ard nomenclature level side by side. [Try it](https://hla-nomenclature-translator-kappa.vercel.app) | TypeScript, Python |
-| [Swytch](https://github.com/aryalsushant/swytch-1b) | Forecasts aerospace employment across 50 states (Break Through Tech AI Studio) | Python, statsmodels, XGBoost |
 
 ---
 
