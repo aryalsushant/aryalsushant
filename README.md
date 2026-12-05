@@ -19,6 +19,12 @@
 - 🔎 **Looking for new grad roles in applied AI starting in 2027**
 
 ---
+### 💼 Experience
+- 🧬 **AI Intern, Gift of Life Marrow Registry** (Summer 2026): built a training tool where 450+ campus ambassadors practice donor conversations with AI personas and get feedback from their managers. Also trained models to predict stem cell collection times and cancellations.
+- 🤖 **Software Engineering Intern, Lumibot** (Fall 2025): built tooling that turns bug reports and feature requests into prioritized GitHub issues, and shipped fixes across the Illumibot Flutter app and React/Node.js site.
+- 🏥 **Software & Data Science Intern, Delta Health Alliance** (Summer 2025): built a learning management platform on AWS and taught Python to 40+ high school students in rural Mississippi.
+
+---
 
 ### ⚙️ Tech Stack
 
@@ -56,12 +62,6 @@
 
 ---
 
-### 🌱 Currently Exploring
-- 💬 ML Research under Dr. Andrew Sung
-- 🧠 AI Engineer Intern @ Gift of Life (Summer 2026)
-- 🛠️ Looking for a Fall 2026 Internship
-
----
 
 ### 📬 Get in Touch!
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sushant-aryal)
