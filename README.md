@@ -20,6 +20,17 @@
 
 ---
 
+### 🎮 My Portfolio Is a Game
+<p align="center">
+  <a href="https://www.sushantaryal.com/interactive"><img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20MY%20PORTFOLIO-sushantaryal.com-00C3FF?style=for-the-badge" alt="Play my portfolio" /></a>
+</p>
+
+Run, jump and dash a robot across floating islands, read my work off the landmarks, collect data shards and climb to the trophy summit. Works on phones too.
+
+Prefer a regular site? There's a [classic version](https://www.sushantaryal.com/classic) too.
+
+---
+
 ### 💼 Experience
 - 🧬 **AI Intern, Gift of Life Marrow Registry** (Summer 2026): built a training tool where 450+ campus ambassadors practice donor conversations with AI personas and get feedback from their managers. Also trained models to predict stem cell collection times and cancellations.
 - 🤖 **Software Engineering Intern, Lumibot** (Fall 2025): built tooling that turns bug reports and feature requests into prioritized GitHub issues, and shipped fixes across the Illumibot Flutter app and React/Node.js site.
