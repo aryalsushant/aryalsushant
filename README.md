@@ -25,6 +25,13 @@
 - 🏥 **Software & Data Science Intern, Delta Health Alliance** (Summer 2025): built a learning management platform on AWS and taught Python to 40+ high school students in rural Mississippi.
 
 ---
+### 📄 Research
+**[Metrics Failure in LLM-Based Code Vulnerability Repair: An Empirical Study and a Change-Aware Screen](https://arxiv.org/abs/2609.26749)**<br>
+O. Nepal, **S. Aryal**, O. Olukola, N. Rahimi. arXiv:2609.26749 (cs.SE), Sept. 2026. [Replication package](https://github.com/OmNepal/llm-vulnrepair-metrics)
+
+The usual metrics for LLM-generated security patches can't be trusted: in one test, returning the original vulnerable code scored higher than every model we evaluated.
+
+---
 
 ### ⚙️ Tech Stack
 
