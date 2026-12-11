@@ -49,7 +49,16 @@ The usual metrics for LLM-generated security patches can't be trusted: in one te
 ---
 
 ### 🌍 Open Source
-- **[Backstage](https://github.com/backstage)** (CNCF): [fixed ADRs not loading from Bitbucket Server](https://github.com/backstage/community-plugins/pull/12062), with more fixes [in review](https://github.com/backstage/backstage/pulls?q=is%3Apr+author%3Aaryalsushant)
+**[Backstage](https://github.com/backstage)** (CNCF), 4 merged:
+- [ADR plugin: read ADRs from Bitbucket Server repositories](https://github.com/backstage/community-plugins/pull/12062)
+- [TechDocs: keep `draft_docs` in `mkdocs.yml`](https://github.com/backstage/backstage/pull/37338)
+- [Fixed a broken test snapshot that was failing CI on master](https://github.com/backstage/backstage/pull/37381)
+- [Stack Overflow plugin: enabled knip dependency reports](https://github.com/backstage/community-plugins/pull/12652)
+
+In review:
+- Backstage: [Bitbucket Server URLs](https://github.com/backstage/backstage/pull/37339), [catalog table row ids](https://github.com/backstage/backstage/pull/37340), [scaffolder nested form titles](https://github.com/backstage/backstage/pull/37341), [shortcuts sidebar scrolling](https://github.com/backstage/community-plugins/pull/12653), [Jest 30 migration](https://github.com/backstage/community-plugins/pull/12651), [cron workflow merge options](https://github.com/backstage/actions/pull/199)
+- [Unsloth notebooks](https://github.com/unslothai/notebooks/pulls?q=is%3Apr+author%3Aaryalsushant): fixes to the Qwen3, AMD GRPO and Whisper fine-tuning notebooks
+- [MDN](https://github.com/mdn/content/pull/46871): clarified when a file input fires `cancel` vs `change`
 
 ---
 
